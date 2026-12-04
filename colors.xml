@@ -1,0 +1,10 @@
+<resources>
+    <color name="brand_blue">#1D4ED8</color>
+    <color name="brand_blue_dark">#1E3A8A</color>
+    <color name="sos_red">#DC2626</color>
+    <color name="emerald_ok">#059669</color>
+    <color name="surface_bg">#F8FAFC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+</resources>
